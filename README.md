@@ -29,7 +29,7 @@ Overall quality is calculated as the unweighted average of the four dimension sc
 
 ## 4. Dashboard Preview
 
-![Master Data Quality Dashboard](images/data-quality-dashboard-preview.png)
+![Master Data Quality Dashboard](data-quality-dashboard-preview.png)
 
 ## 5. Key Findings
 
