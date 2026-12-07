@@ -1,0 +1,91 @@
+DataObject,RecordID,CustomerName,Email,Country,TaxReference,Phone,CreatedDate,Status
+Customer,CUS0001,CUS_Customer_001,CUS001@example.com,India,TX01000001,+91-9000000001,2025-01-08,Active
+Customer,CUS0002,CUS_Customer_002,CUS002@example.com,Germany,TX02000002,+91-9000000002,2025-01-15,Active
+Customer,CUS0003,CUS_Customer_003,CUS003@example.com,Singapore,TX03000003,+91-9000000003,2025-01-22,Active
+Customer,CUS0004,,CUS004@example.com,United States,TX04000004,+91-9000000004,2025-01-29,Active
+Customer,CUS0005,CUS_Customer_005,CUS005.example.com,United Kingdom,TX05000005,+91-9000000005,2025-02-05,Active
+Customer,CUS0006,CUS_Customer_006,,India,TX01000006,+91-9000000006,2025-02-12,Active
+Customer,CUS0007,CUS_Customer_007,CUS007@example.com,Atlantis,TX02000007,+91-9000000007,2025-02-19,Active
+Customer,CUS0008,CUS_Customer_008,CUS008@example.com,Singapore,TX03000008,+91-9000000008,31/31/2025,Active
+Customer,CUS0009,CUS_Customer_009,CUS009@example.com,United States,TX04000009,+91-9000000009,2025-03-05,Unknown
+Customer,CUS0010,CUS_Customer_010,CUS010@example.com,United Kingdom,,+91-9000000010,2025-03-12,Active
+Customer,CUS0011,CUS_Customer_011,CUS011@example.com,India,TX01000011,ABC123,2025-03-19,Active
+Customer,CUS0012,CUS_Customer_012,CUS001@example.com,Germany,TX02000012,+91-9000000012,2025-03-26,Active
+Customer,CUS0013,,CUS013@example.com,Singapore,TX03000013,+91-9000000013,2025-04-02,Active
+Customer,CUS0014,CUS_Customer_014,CUS014@example.com,United States,TX04000014,+91-9000000014,2025-04-09,Active
+Customer,CUS0015,CUS_Customer_015,CUS015@example.com,United Kingdom,TX05000015,+91-9000000015,2025-04-16,Active
+Customer,CUS0016,CUS_Customer_016,CUS016.example.com,India,TX01000016,+91-9000000016,2025-04-23,Active
+Customer,CUS0017,CUS_Customer_017,,Germany,TX02000017,+91-9000000017,2025-04-30,Active
+Customer,CUS0018,CUS_Customer_018,CUS018@example.com,Atlantis,TX03000018,+91-9000000018,2025-05-07,Active
+Customer,CUS0019,CUS_Customer_019,CUS019@example.com,United States,TX04000019,+91-9000000019,31/31/2025,Active
+Customer,CUS0020,CUS_Customer_020,CUS020@example.com,United Kingdom,TX05000020,+91-9000000020,2025-05-21,Unknown
+Customer,CUS0021,CUS_Customer_021,CUS021@example.com,India,,+91-9000000021,2025-05-28,Active
+Customer,CUS0022,,CUS022@example.com,Germany,TX02000022,+91-9000000022,2025-06-04,Active
+Customer,CUS0023,CUS_Customer_023,CUS023@example.com,Singapore,TX03000023,ABC123,2025-06-11,Active
+Customer,CUS0024,CUS_Customer_024,CUS024@example.com,United States,TX99000024,+91-9000000024,2025-06-18,Active
+Customer,CUS0025,CUS_Customer_025,CUS025@example.com,United Kingdom,TX05000025,+91-9000000025,2025-06-25,Active
+Customer,CUS0026,CUS_Customer_026,CUS026@example.com,India,TX01000026,+91-9000000026,2025-07-02,Active
+Customer,CUS0027,CUS_Customer_027,CUS027.example.com,Germany,TX02000027,+91-9000000027,2025-07-09,Active
+Customer,CUS0028,CUS_Customer_028,CUS028@example.com,Atlantis,TX03000028,+91-9000000028,2025-07-16,Active
+Customer,CUS0029,CUS_Customer_029,CUS029@example.com,United States,TX04000029,+91-9000000029,2025-07-23,Active
+Customer,CUS0030,CUS_Customer_030,CUS030@example.com,United Kingdom,TX05000030,+91-9000000030,2025-07-30,Active
+INVC,INV0001,INV_Customer_001,INV001@example.com,India,TX01000001,+91-9000000001,2025-01-08,Active
+INVC,INV0002,INV_Customer_002,INV002@example.com,Germany,TX02000002,+91-9000000002,2025-01-15,Active
+INVC,INV0003,INV_Customer_003,INV003@example.com,Singapore,TX03000003,+91-9000000003,2025-01-22,Active
+INVC,INV0004,,INV004@example.com,United States,TX04000004,+91-9000000004,2025-01-29,Active
+INVC,INV0005,INV_Customer_005,INV005.example.com,United Kingdom,TX05000005,+91-9000000005,2025-02-05,Active
+INVC,INV0006,INV_Customer_006,,India,TX01000006,+91-9000000006,2025-02-12,Active
+INVC,INV0007,INV_Customer_007,INV007@example.com,Atlantis,TX02000007,+91-9000000007,2025-02-19,Active
+INVC,INV0008,INV_Customer_008,INV008@example.com,Singapore,TX03000008,+91-9000000008,31/31/2025,Active
+INVC,INV0009,INV_Customer_009,INV009@example.com,United States,TX04000009,+91-9000000009,2025-03-05,Unknown
+INVC,INV0010,INV_Customer_010,INV010@example.com,United Kingdom,,+91-9000000010,2025-03-12,Active
+INVC,INV0011,INV_Customer_011,INV011@example.com,India,TX01000011,ABC123,2025-03-19,Active
+INVC,INV0012,INV_Customer_012,INV001@example.com,Germany,TX02000012,+91-9000000012,2025-03-26,Active
+INVC,INV0013,,INV013@example.com,Singapore,TX03000013,+91-9000000013,2025-04-02,Active
+INVC,INV0014,INV_Customer_014,INV014@example.com,United States,TX04000014,+91-9000000014,2025-04-09,Active
+INVC,INV0015,INV_Customer_015,INV015@example.com,United Kingdom,TX05000015,+91-9000000015,2025-04-16,Active
+INVC,INV0016,INV_Customer_016,INV016.example.com,India,TX01000016,+91-9000000016,2025-04-23,Active
+INVC,INV0017,INV_Customer_017,,Germany,TX02000017,+91-9000000017,2025-04-30,Active
+INVC,INV0018,INV_Customer_018,INV018@example.com,Atlantis,TX03000018,+91-9000000018,2025-05-07,Active
+INVC,INV0019,INV_Customer_019,INV019@example.com,United States,TX04000019,+91-9000000019,31/31/2025,Active
+INVC,INV0020,INV_Customer_020,INV020@example.com,United Kingdom,TX05000020,+91-9000000020,2025-05-21,Unknown
+INVC,INV0021,INV_Customer_021,INV021@example.com,India,,+91-9000000021,2025-05-28,Active
+INVC,INV0022,,INV022@example.com,Germany,TX02000022,+91-9000000022,2025-06-04,Active
+INVC,INV0023,INV_Customer_023,INV023@example.com,Singapore,TX03000023,ABC123,2025-06-11,Active
+INVC,INV0024,INV_Customer_024,INV024@example.com,United States,TX99000024,+91-9000000024,2025-06-18,Active
+INVC,INV0025,INV_Customer_025,INV025@example.com,United Kingdom,TX05000025,+91-9000000025,2025-06-25,Active
+INVC,INV0026,INV_Customer_026,INV026@example.com,India,TX01000026,+91-9000000026,2025-07-02,Active
+INVC,INV0027,INV_Customer_027,INV027.example.com,Germany,TX02000027,+91-9000000027,2025-07-09,Active
+INVC,INV0028,INV_Customer_028,INV028@example.com,Atlantis,TX03000028,+91-9000000028,2025-07-16,Active
+INVC,INV0029,INV_Customer_029,INV029@example.com,United States,TX04000029,+91-9000000029,2025-07-23,Active
+INVC,INV0030,INV_Customer_030,INV030@example.com,United Kingdom,TX05000030,+91-9000000030,2025-07-30,Active
+Potential Customer,PCU0001,PCU_Customer_001,PCU001@example.com,India,TX01000001,+91-9000000001,2025-01-08,Active
+Potential Customer,PCU0002,PCU_Customer_002,PCU002@example.com,Germany,TX02000002,+91-9000000002,2025-01-15,Active
+Potential Customer,PCU0003,PCU_Customer_003,PCU003@example.com,Singapore,TX03000003,+91-9000000003,2025-01-22,Active
+Potential Customer,PCU0004,,PCU004@example.com,United States,TX04000004,+91-9000000004,2025-01-29,Active
+Potential Customer,PCU0005,PCU_Customer_005,PCU005.example.com,United Kingdom,TX05000005,+91-9000000005,2025-02-05,Active
+Potential Customer,PCU0006,PCU_Customer_006,,India,TX01000006,+91-9000000006,2025-02-12,Active
+Potential Customer,PCU0007,PCU_Customer_007,PCU007@example.com,Atlantis,TX02000007,+91-9000000007,2025-02-19,Active
+Potential Customer,PCU0008,PCU_Customer_008,PCU008@example.com,Singapore,TX03000008,+91-9000000008,31/31/2025,Active
+Potential Customer,PCU0009,PCU_Customer_009,PCU009@example.com,United States,TX04000009,+91-9000000009,2025-03-05,Unknown
+Potential Customer,PCU0010,PCU_Customer_010,PCU010@example.com,United Kingdom,,+91-9000000010,2025-03-12,Active
+Potential Customer,PCU0011,PCU_Customer_011,PCU011@example.com,India,TX01000011,ABC123,2025-03-19,Active
+Potential Customer,PCU0012,PCU_Customer_012,PCU001@example.com,Germany,TX02000012,+91-9000000012,2025-03-26,Active
+Potential Customer,PCU0013,,PCU013@example.com,Singapore,TX03000013,+91-9000000013,2025-04-02,Active
+Potential Customer,PCU0014,PCU_Customer_014,PCU014@example.com,United States,TX04000014,+91-9000000014,2025-04-09,Active
+Potential Customer,PCU0015,PCU_Customer_015,PCU015@example.com,United Kingdom,TX05000015,+91-9000000015,2025-04-16,Active
+Potential Customer,PCU0016,PCU_Customer_016,PCU016.example.com,India,TX01000016,+91-9000000016,2025-04-23,Active
+Potential Customer,PCU0017,PCU_Customer_017,,Germany,TX02000017,+91-9000000017,2025-04-30,Active
+Potential Customer,PCU0018,PCU_Customer_018,PCU018@example.com,Atlantis,TX03000018,+91-9000000018,2025-05-07,Active
+Potential Customer,PCU0019,PCU_Customer_019,PCU019@example.com,United States,TX04000019,+91-9000000019,31/31/2025,Active
+Potential Customer,PCU0020,PCU_Customer_020,PCU020@example.com,United Kingdom,TX05000020,+91-9000000020,2025-05-21,Unknown
+Potential Customer,PCU0021,PCU_Customer_021,PCU021@example.com,India,,+91-9000000021,2025-05-28,Active
+Potential Customer,PCU0022,,PCU022@example.com,Germany,TX02000022,+91-9000000022,2025-06-04,Active
+Potential Customer,PCU0023,PCU_Customer_023,PCU023@example.com,Singapore,TX03000023,ABC123,2025-06-11,Active
+Potential Customer,PCU0024,PCU_Customer_024,PCU024@example.com,United States,TX99000024,+91-9000000024,2025-06-18,Active
+Potential Customer,PCU0025,PCU_Customer_025,PCU025@example.com,United Kingdom,TX05000025,+91-9000000025,2025-06-25,Active
+Potential Customer,PCU0026,PCU_Customer_026,PCU026@example.com,India,TX01000026,+91-9000000026,2025-07-02,Active
+Potential Customer,PCU0027,PCU_Customer_027,PCU027.example.com,Germany,TX02000027,+91-9000000027,2025-07-09,Active
+Potential Customer,PCU0028,PCU_Customer_028,PCU028@example.com,Atlantis,TX03000028,+91-9000000028,2025-07-16,Active
+Potential Customer,PCU0029,PCU_Customer_029,PCU029@example.com,United States,TX04000029,+91-9000000029,2025-07-23,Active
+Potential Customer,PCU0030,PCU_Customer_030,PCU030@example.com,United Kingdom,TX05000030,+91-9000000030,2025-07-30,Active
